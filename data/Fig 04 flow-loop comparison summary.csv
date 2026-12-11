@@ -1,0 +1,5 @@
+set,tests,wape_pct,mae_points,bias_points,rmse_points,within_10_points_pct,within_error_band_pct,tests_with_rotation,residual_bed_within_1_point_of_measured_or_below
+all,337,15.99,7.27,-2.06,9.6,74.48,57.57,320,304
+Iyoho (1980),47,73.06,13.44,6.62,16.55,38.3,12.77,30,18
+Jalukar (1993),272,11.96,6.13,-4.03,7.56,80.51,66.54,272,272
+Tomren et al. (1986),18,29.49,8.3,5.08,12.13,77.78,38.89,18,14

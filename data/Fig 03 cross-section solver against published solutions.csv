@@ -1,0 +1,8 @@
+test,quantity,points,max_abs_difference,max_rel_difference_pct,min_pct,max_pct
+"Piercy et al. (1933), Newtonian, eccentric annulus",flow rate ratio,10,,0.11644659373613031,0.0,0.11644659373613031
+"Haciislamoglu and Langlinais (1990), power law, eccentric annulus",pressure gradient ratio,10,,2.582404748651479,-2.582404748651479,0.4488389145746563
+"Fredrickson and Bird (1958), Bingham plastic, concentric annulus",pressure gradient,5,,0.7457719627892545,-0.7457719627892545,-0.5622881724176021
+"Couette flow, exact, rotating pipe",swirl velocity,20,0.0011010527894663724,,,
+"Jones and Leung (1981), turbulent annulus",friction factor,10,,8.26216371256141,-3.1998078017157816,8.26216371256141
+"Yield power law, concentric annulus, exact solution",pressure gradient,5,,2.6804332316416657,-0.3927577570033036,2.6804332316416657
+"API RP 13D, yield power law, laminar to turbulent (not drawn)",friction factor,11,,20.815264734676376,-20.815264734676376,6.964448627009134

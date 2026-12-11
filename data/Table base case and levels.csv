@@ -1,0 +1,14 @@
+parameter,unit,levels,base,held_fixed
+Flow rate while circulating,gal/min,"400, 450, 500, 550",500,"drilled at 450 gal/min, 60 rev/min and 80 ft/hr; circulated at 120 rev/min"
+Rotary speed while circulating,rev/min,"0, 60, 120, 160",120,"drilled at 450 gal/min, 60 rev/min and 80 ft/hr; circulated at 500 gal/min"
+Rate of penetration while drilling,ft/hr,"40, 80, 120, 160",80,drilled at 450 gal/min and 60 rev/min; circulated at 500 gal/min and 120 rev/min
+"Cross-section, flow rate",gal/min,350 to 600 in steps of 25,500,"bed blockage of 10 %, grid of 240 nodes"
+"Cross-section, rotary speed",rev/min,0 to 160 in steps of 10,120,"bed blockage of 10 %, grid of 240 nodes"
+"Cross-section, bed blockage",%,"0, 5, 10, 15, 20, 25",10,"120 rev/min, grid of 240 nodes"
+Candidate drilling practices,,"flow rate 350 to 600 gal/min in steps of 25, rotary speed 0 and 40 to 160 rev/min in steps of 20",,80 ft/hr
+Candidate circulations before the trip,,"flow rate 400 to 600 gal/min in steps of 25, rotary speed 0 to 160 rev/min in steps of 20",,"drilled at 450 gal/min, 60 rev/min and 80 ft/hr"
+"Virtual rig, rate of penetration by stand",ft/hr,"60, 80, 100, 120, 140, 160, 140, 120, 100, 80",,ten stands of 93 ft; practice in use 450 gal/min and 60 rev/min
+Limits of the lateral,,"flow rate up to 600 gal/min, rotary speed up to 160 rev/min (120 rev/min in common practice), pump pressure up to 4,500 psi, ECD up to 12.0 lbm/gal",,
+Well,,"8.5-in. hole, 5-in. drillpipe, 17,500 ft measured depth, kickoff at 7,500 ft, 10 deg/100 ft build, eccentricity 0.6",,
+Mud,,"9.5 lbm/gal, yield stress 6 lbf/100 ft2, consistency index 0.4 lbf s^n/100 ft2, flow index 0.65",,
+Cuttings,,"0.15 in., 21.7 lbm/gal",,

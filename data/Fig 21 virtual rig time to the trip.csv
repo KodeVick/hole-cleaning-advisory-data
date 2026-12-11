@@ -1,0 +1,4 @@
+case,drilling_hr,circulation_hr,rig_time_to_trip_hr,bed_at_the_trip_pct,removable_bed_at_the_trip_pts
+"practice in use, three bottoms-up",9.194821428571428,3.9696298452786447,13.164451273850073,16.16522306393262,9.08795664881188
+"recommended practice, three bottoms-up",9.194821428571428,3.6984128993279297,12.893234327899357,7.050304331353447,0.0
+"recommended practice, call of the team",9.194821428571428,2.0341271,11.22894852857143,7.077266415120739,0.0

@@ -1,0 +1,69 @@
+q_gpm,rpm,rop_limit_fthr,limited_by
+400.0,60.0,1.0,residual state
+412.5,60.0,2.0,residual state
+425.0,60.0,6.0,residual state
+437.5,60.0,8.0,residual state
+450.0,60.0,12.0,residual state
+462.5,60.0,16.0,residual state
+475.0,60.0,22.0,residual state
+487.5,60.0,28.0,residual state
+500.0,60.0,36.0,residual state
+512.5,60.0,46.0,residual state
+525.0,60.0,58.0,residual state
+537.5,60.0,76.0,residual state
+550.0,60.0,102.0,residual state
+562.5,60.0,146.0,residual state
+575.0,60.0,232.0,residual state
+587.5,60.0,400.0,none within the search
+600.0,60.0,400.0,none within the search
+400.0,90.0,6.0,residual state
+412.5,90.0,10.0,residual state
+425.0,90.0,12.0,residual state
+437.5,90.0,18.0,residual state
+450.0,90.0,23.0,residual state
+462.5,90.0,29.0,residual state
+475.0,90.0,38.0,residual state
+487.5,90.0,48.0,residual state
+500.0,90.0,62.0,residual state
+512.5,90.0,82.0,residual state
+525.0,90.0,110.0,residual state
+537.5,90.0,156.0,residual state
+550.0,90.0,250.0,residual state
+562.5,90.0,400.0,none within the search
+575.0,90.0,400.0,none within the search
+587.5,90.0,400.0,none within the search
+600.0,90.0,400.0,none within the search
+400.0,120.0,14.0,residual state
+412.5,120.0,18.0,residual state
+425.0,120.0,24.0,residual state
+437.5,120.0,30.0,residual state
+450.0,120.0,40.0,residual state
+462.5,120.0,52.0,residual state
+475.0,120.0,68.0,residual state
+487.5,120.0,92.0,residual state
+500.0,120.0,130.0,residual state
+512.5,120.0,182.0,residual state
+525.0,120.0,284.0,residual state
+537.5,120.0,400.0,none within the search
+550.0,120.0,400.0,none within the search
+562.5,120.0,400.0,none within the search
+575.0,120.0,400.0,none within the search
+587.5,120.0,400.0,none within the search
+600.0,120.0,400.0,none within the search
+400.0,160.0,36.0,residual state
+412.5,160.0,46.0,residual state
+425.0,160.0,58.0,residual state
+437.5,160.0,75.0,residual state
+450.0,160.0,98.0,residual state
+462.5,160.0,138.0,residual state
+475.0,160.0,209.0,residual state
+487.5,160.0,386.0,residual state
+500.0,160.0,400.0,none within the search
+512.5,160.0,400.0,none within the search
+525.0,160.0,400.0,none within the search
+537.5,160.0,400.0,none within the search
+550.0,160.0,400.0,none within the search
+562.5,160.0,400.0,none within the search
+575.0,160.0,400.0,none within the search
+587.5,160.0,400.0,none within the search
+600.0,160.0,400.0,none within the search

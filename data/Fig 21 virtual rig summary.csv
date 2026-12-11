@@ -1,0 +1,3 @@
+practice,q_gpm,rpm,rop_last_stand,t_bu_min,reaches_residual,reason,required_bu_transport,required_min_transport,required_bu_spinn,required_bu_team,forecast_source,rule_bu,rule_min,bed_after_rule_pct,removable_after_rule_pts,bed_reference_pct,drill_hr
+practice in use,450.0,60.0,80.0,79.39259690557289,False,"circulation at 450 gal/min and 60 rev/min leaves a bed of 13.4 %, above the residual bed of 7.1 %",,,,,spinn (confirmed by the solver),3.0,238.17779071671868,16.16522306393262,9.08795664881188,7.077266415120739,9.194821428571428
+recommended,483.0,120.0,80.0,73.9682579865586,True,,1.6500000043556293,122.047626,1.45,1.45,spinn (confirmed by the solver),3.0,221.9047739596758,7.050304331353447,0.0,7.077266415120739,9.194821428571428

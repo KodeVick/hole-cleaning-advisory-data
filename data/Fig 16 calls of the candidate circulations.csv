@@ -1,0 +1,4 @@
+,SPINN Model: clean,SPINN Model: removable bed,SPINN Model: too slow
+transport model: clean,21,0,0
+transport model: removable bed,0,36,0
+transport model: too slow,0,0,24

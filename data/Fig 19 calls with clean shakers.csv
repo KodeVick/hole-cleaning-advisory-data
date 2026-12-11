@@ -1,0 +1,9 @@
+set,call,cases,bed_called_bed,bed_called_clean,residual_called_bed,residual_called_clean,uncertain_over_bed,uncertain_over_residual,accuracy_pct,precision_pct,recall_pct,specificity_pct,f1_pct
+8.5-in. lateral,returns alone,266,0,211,0,55,0.0,0.0,20.676691729323306,0.0,0.0,100.0,0.0
+8.5-in. lateral,team,266,211,0,14,41,11.0,14.0,94.73684210526315,93.77777777777779,100.0,74.54545454545455,96.78899082568807
+Utah FORGE 16A,returns alone,425,0,356,0,69,0.0,0.0,16.235294117647058,0.0,0.0,100.0,0.0
+Utah FORGE 16A,team,425,356,0,0,69,2.0,0.0,100.0,100.0,100.0,100.0,100.0
+Utah FORGE 16B,returns alone,130,0,112,0,18,0.0,0.0,13.846153846153847,0.0,0.0,100.0,0.0
+Utah FORGE 16B,team,130,112,0,0,18,0.0,0.0,100.0,100.0,100.0,100.0,100.0
+all,returns alone,821,0,679,0,142,,,17.295980511571255,0.0,0.0,100.0,0.0
+all,team,821,679,0,14,128,,,98.29476248477467,97.97979797979798,100.0,90.14084507042254,98.9795918367347
